@@ -1,15 +1,15 @@
-# kunit
+# unitkimu
 
-![test](https://github.com/kimu434/kunit/actions/workflows/test.yml/badge.svg)
+![test](https://github.com/kimu434/unitkimu/actions/workflows/test.yml/badge.svg)
 
 標準入力から読み込んだ数値を、指定した物理・工学単位（角度・速度・温度）へ変換して標準出力へ出力するLinuxコマンドです。
 
 ## インストール方法
 
 ```bash
-$ git clone https://github.com/kimu434/kunit.git
-$ cd kunit
-$ chmod +x kunit
+$ git clone https://github.com/kimu434/unitkimu.git
+$ cd unitkimu
+$ chmod +x unitkimu
 ```
 
 ## 使い方
@@ -33,11 +33,11 @@ $ chmod +x kunit
 ### 実行例
 
 ```bash
-$ echo "0 90 180" | ./kunit deg2rad
+$ echo "0 90 180" | ./unitkimu deg2rad
 0 1.570796 3.141593
-$ echo 1 | ./kunit deg2rad -r 10
+$ echo 1 | ./unitkimu deg2rad -r 10
 0.0174532925
-$ echo 1000000 | ./kunit ms2kmh
+$ echo 1000000 | ./unitkimu ms2kmh
 3600000
 ```
 
