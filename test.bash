@@ -4,16 +4,16 @@
 ng () { echo "${1}行目が違うよ"; res=1; }
 res=0
 out=$(echo "0 90 180" | ./unitkimu deg2rad)
-[ "${out}" = "0 1.570796 3.141593" ] \vert{}\vert{} ng "$LINENO"
+[ "${out}" = "0 1.570796 3.141593" ] || ng "$LINENO"
 out=$(echo 1 | ./unitkimu deg2rad -r 10)
-[ "${out}" = "0.0174532925" ] \vert{}\vert{} ng "$LINENO"
+[ "${out}" = "0.0174532925" ] || ng "$LINENO"
 out=$(echo 1000000 | ./unitkimu ms2kmh)
-[ "${out}" = "3600000" ] \vert{}\vert{} ng "$LINENO"
+[ "${out}" = "3600000" ] || ng "$LINENO"
 out=$(echo "36 72" | ./unitkimu kmh2ms)
-[ "${out}" = "10 20" ] \vert{}\vert{} ng "$LINENO"
+[ "${out}" = "10 20" ] || ng "$LINENO"
 out=$(echo "0 100" | ./unitkimu c2f)
-[ "${out}" = "32 212" ] \vert{}\vert{} ng "$LINENO"
+[ "${out}" = "32 212" ] || ng "$LINENO"
 echo "abc" | ./unitkimu deg2rad
-[ "$?" = 1 ] \vert{}\vert{} ng "$LINENO"
+[ "$?" = 1 ] || ng "$LINENO"
 [ "${res}" = 0 ] && echo OK
 exit $res
