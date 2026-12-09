@@ -8,7 +8,8 @@
 
 ```bash
 $ git clone https://github.com/kimu434/unitkimu.git
-$cd unitkimu$ chmod +x unitkimu
+$ cd unitkimu
+$ chmod +x unitkimu
 ```
 
 ## 使い方
@@ -32,7 +33,9 @@ $cd unitkimu$ chmod +x unitkimu
 ```bash
 $ echo "0 90 180" | ./unitkimu deg2rad
 0 1.570796 3.141593
-$echo 1 | ./unitkimu deg2rad -r 10 0.0174532925$ echo 1000000 | ./unitkimu ms2kmh
+$ echo 1 | ./unitkimu deg2rad -r 10
+0.0174532925
+$ echo 1000000 | ./unitkimu ms2kmh
 3600000
 ```
 
