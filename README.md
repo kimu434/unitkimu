@@ -8,7 +8,8 @@
 
 ```bash
 $ git clone https://github.com/kimu434/unitconv.git
-$cd unitconv$ chmod +x unitconv
+$ cd unitconv
+$ chmod +x unitconv
 ```
 
 ## 使い方
@@ -34,7 +35,9 @@ $cd unitconv$ chmod +x unitconv
 ```bash
 $ echo "0 90 180" | ./unitconv deg2rad
 0 1.570796 3.141593
-$echo 1 \vert{} ./unitconv deg2rad -r 10 0.0174532925$ echo 1000000 | ./unitconv ms2kmh
+$ echo 1 | ./unitconv deg2rad -r 10
+0.0174532925
+$ echo 1000000 | ./unitconv ms2kmh
 3600000
 ```
 
