@@ -2,19 +2,16 @@
 
 ![test](https://github.com/kimu434/unitconv/actions/workflows/test.yml/badge.svg)
 
-標準入力から読み込んだ数値を、指定した物理・工学単位（角度・速度・温度）へ変換して標準出力へ出力するLinuxコマンドです。パイプ（`|`）でつないでデータ処理に利用できます。
+標準入力から読み込んだ数値を、指定した物理・工学単位（角度・速度・温度）へ変換して標準出力へ出力するLinuxコマンドです。
 
 ## インストール方法
 
 ```bash
-git clone https://github.com/kimu434/unitconv.git
-cd unitconv
-chmod +x unitconv
+$ git clone https://github.com/kimu434/unitconv.git
+$cd unitconv$ chmod +x unitconv
 ```
 
 ## 使い方
-
-変換モードを引数に指定し、標準入力から数値を渡します。
 
 | モード | 変換内容 |
 | :--- | :--- |
@@ -25,20 +22,24 @@ chmod +x unitconv
 | `c2f` | 摂氏（℃） → 華氏（℉） |
 | `f2c` | 華氏（℉） → 摂氏（℃） |
 
+### オプション
+
+| オプション | 説明 |
+| :--- | :--- |
+| `-r <桁数>`, `--round <桁数>` | 出力する小数点以下の桁数を指定します（0以上の整数）。 |
+| `-h`, `--help` | ヘルプメッセージを表示します。 |
+
 ### 実行例
 
 ```bash
 $ echo "0 90 180" | ./unitconv deg2rad
 0 1.570796 3.141593
-
-$ echo "180" | ./unitconv deg2rad -r 4
-3.1416
+$echo 1 \vert{} ./unitconv deg2rad -r 10 0.0174532925$ echo 1000000 | ./unitconv ms2kmh
+3600000
 ```
 
-## 必要なソフトウェア
+## 必要なソフトウェア・テスト環境
 - Python（テスト済みバージョン: 3.10〜3.14）
-
-## テスト環境
 - Ubuntu 24.04 LTS
 
 ## ライセンス
